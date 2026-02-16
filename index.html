@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List</title>
+</head>
+<body>
+    <div id="container">
+        <!-- header -->
+        <div id="header">
+            <h2>To do List</h2>
+        </div>
+        <!-- input box -->
+        <div id="form">
+            <input type="text" class="input-item" name="input_box" id="input-box" placeholder="Add Task"/>
+            <button id="input-button" onclick="addTask">Add</button>
+        </div>
+        <!-- task list -->
+        <h2>Task List</h2>
+        <ul id="list-container"></ul>
+        <hr/>
+        <div class="counter-container">
+            <div id="task-counter">
+                Completed: <span id=""completed-counter">0</span> | Uncompleted:
+                <span id="uncompleted-counter">0</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
